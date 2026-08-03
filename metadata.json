@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS AI Assistant",
+  "description": "Powerful AI Assistant with hybrid offline task execution, Cyber Arc Reactor HUD theme, voice TTS/STT, live web sandbox runner, AI image generator, and project exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
